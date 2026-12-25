@@ -2,9 +2,9 @@ Digital Literacy Portfolio
 # My Digital Literacy & AI Portfolio
 
 ## About Me
-Hello! My name is Thay You.
-I am a student studying Software Engineering .
-I am interested in technology and artificial intelligence.
+- Hello! My name is Thay You.
+- I am a student studying Software Engineering.
+- I am interested in technology and artificial intelligence.
 
 ## What I Learned
 - I learned how to use AI tools for studying.
