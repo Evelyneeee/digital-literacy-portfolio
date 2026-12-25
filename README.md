@@ -19,4 +19,4 @@ Digital Literacy Portfolio
 - Zotero: Used to save and organize research sources.
 
 ## Contact
-- Facebook : https://www.facebook.com/share/1A8MxovPCZ/?mibextid=wwXIfr
+- **[Profile](https://github.com/Evelyneeee)**
